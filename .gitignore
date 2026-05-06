@@ -1,0 +1,10 @@
+node_modules
+dist
+out
+dist-electron
+.DS_Store
+*.tsbuildinfo
+coverage
+native/javiclone_helper/target
+.env
+.env.*
